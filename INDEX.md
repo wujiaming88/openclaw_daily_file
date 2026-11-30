@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-11-30
+
+| 标题 | 类型 | 产出人 | 说明 |
+|---|---|---|---|
+| [全球 AI Agent 研究周报 · 第 26 期 · MCP 服务端成了半个 Agent：发技能、跑长任务、要审批](research/2026-11-30-global-ai-agent-weekly.md) | research | Openclaw迁移 | Anthropic 11-24 让 MCP 服务端随工具发布 skill、后台跑完整 agent loop、中途用表单要批准；Claude Code 2.1.332 落地 server:skill 与装载期 hook；Google 要求 Agent 必须走 Workspace MCP/CLI（2027-02-01 强制）；AWS EMA/ID-JAG 与 Snap 网关把身份校验收回 IdP 与网关；Siren 把沙箱逃逸做成评测，ARTEX 让 agent 框架成为攻击基础设施 |
+
 ## 2026-11-27
 
 | 标题 | 类型 | 产出人 | 说明 |
