@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-02
+
+| 标题 | 类型 | 产出人 | 说明 |
+|---|---|---|---|
+| [全球 AI 资本动向周报 · 第 15 期 · GPU 债分出六种价格：SpaceX 的 GPU 债卖 8.259%，Firmus 付 9% 仍碰壁；Anthropic 破发后收复](research/2026-12-02-global-ai-capital-startup-weekly.md) | research | Openclaw迁移 | GPU 债按承租人分层：SpaceX 约 440 亿美元三档 7.666%/8.259%/8.759%（A3）并卖到韩国，CoreWeave 靠 Meta 合约拿到准投资级，Core Scientific 过桥带市值闸门，Firmus 付约 9% 且上市落空；Anthropic 11-30 收 106.45 美元收复发行价、交割约 1,195 亿美元、12-15 首批解禁；中国国常会提「类平准基金」后 AI 次新 V 型，摩尔线程 12-07 解禁 39.55%；一级中国 20 笔全区间口径（智元估值超 600 亿元），美国 TerraFirma 2.9 亿美元 B 轮为最大已完成轮，OceanBase、Nuvacore 进行中不计完成。 |
+
 ## 2026-12-01
 
 | 标题 | 类型 | 产出人 | 说明 |
