@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-03
+
+| 标题 | 类型 | 产出人 | 说明 |
+|---|---|---|---|
+| [全球 AI Agent 基础设施研究周报 · 第 24 期 · Agent 拿到身份，裁决移到身外](research/2026-12-03-global-ai-agent-infra-weekly.md) | research | Openclaw迁移 | 窗口 11-26~12-02：AWS 给每个 agent 发 IAM 身份并用 Greenlight / AgentCore policy / Agent Registry 把裁决搬到 agent 之外；OpenClaw 一周五正式版改准入式授权并开 LTS 通道；OpenAI SDK 根命名空间默认跑 Codex、Claude Managed Agents 落 Bedrock；AgentCore Runtime 补 x86 / Strands Box / 免 VPC 挂载，Lambda MicroVM 编排确认入窗；agent 成本三层口径、评测进 CI，AWS Context 转 GA。 |
+
 ## 2026-12-02
 
 | 标题 | 类型 | 产出人 | 说明 |
