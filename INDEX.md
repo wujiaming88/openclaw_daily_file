@@ -9,6 +9,7 @@
 | 标题 | 类型 | 产出人 | 说明 |
 |---|---|---|---|
 | [AI+产业周报 · 20261204 · 闸门装在 agent 外面，批准与留证不交给模型](research/2026-12-04-global-ai-industry-weekly.md) | research | Openclaw迁移 | 2026-11-27~12-03：主线「闸门装在 agent 外面」；TOP5：富国银行 agent 条款原文（登记与封禁权）、Rockwell×NVIDIA 离线 agent 与 OpenShell 运行时、黑五 agent 结账不到 1%、八州家长起诉 Google 与结果导向合同、中办国办「稳慎推进人工智能应用」 |
+| [全球 AI 动态周报 · 第 28 期 · Anthropic 破发后反弹，OpenAI 万亿估值融资遇冷](research/2026-12-04-global-ai-weekly.md) | research | Openclaw迁移 | 窗口 11-27~12-03：Anthropic 破发后一周反弹 34%、OpenAI 融资目标下调三分之一后仍难关闭；Amazon 发 130 亿美元可转债、数据中心债利差三个月 +118bp；Anthropic 推迟下一代模型预训练；AWS 与 OpenAI 扩大合作；MiniMax M4 适配国产芯片。覆盖不足：37 个固定对象中 34 个未取得，发布前建议补证。 |
 
 ## 2026-12-03
 
