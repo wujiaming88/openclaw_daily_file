@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-07
+
+| 标题 | 类型 | 产出人 | 说明 |
+|---|---|---|---|
+| [全球 AI Agent 研究周报 · 第 27 期 · Harness 成了可替换的部件：Codex 进 SDK，Cursor 换壳，工具目录收窄](research/2026-12-07-global-ai-agent-weekly.md) | research | Openclaw迁移 | OpenAI Agents SDK v1 预览版把 Codex 的 agent loop 嵌进 Python；Cursor 11-30 更名 Grok Build，TUI 改跑 Cursor harness 并一条命令迁移 Claude Code 配置；OpenClaw 2026.12.1 把 Tool Search 设为默认并推出 Code Mode；Claude Code 一周五版，新增 /claude-api harness-audit；MCP 官方参考服务器 v2.7.0 修复 32 条安全公告；OpenAI 把 dots 下放到 Plus 并推出 1Password 登录注入与 ChatGPT Wallet |
+
 ## 2026-12-04
 
 | 标题 | 类型 | 产出人 | 说明 |
