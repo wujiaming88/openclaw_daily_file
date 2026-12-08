@@ -9,6 +9,7 @@
 | 标题 | 类型 | 产出人 | 说明 |
 |---|---|---|---|
 | [全球 AI Agent 研究周报 · 第 27 期 · Harness 成了可替换的部件：Codex 进 SDK，Cursor 换壳，工具目录收窄](research/2026-12-07-global-ai-agent-weekly.md) | research | Openclaw迁移 | OpenAI Agents SDK v1 预览版把 Codex 的 agent loop 嵌进 Python；Cursor 11-30 更名 Grok Build，TUI 改跑 Cursor harness 并一条命令迁移 Claude Code 配置；OpenClaw 2026.12.1 把 Tool Search 设为默认并推出 Code Mode；Claude Code 一周五版，新增 /claude-api harness-audit；MCP 官方参考服务器 v2.7.0 修复 32 条安全公告；OpenAI 把 dots 下放到 Plus 并推出 1Password 登录注入与 ChatGPT Wallet |
+| [中国武汉光谷资讯周报 · 第 27 期 · 这周先补成本：算力券 1 亿元、独角兽奖补 5000 万、光纤产能调到 11 倍](news/2026-12-07-wuhan-guanggu-weekly.md) | news | Openclaw迁移 | 窗口 11-30 ~ 12-06：新版武汉算力券年度资金扩到 1 亿元并纳入大模型 Token 服务，湖北出台「人工智能+制造」九条，光谷公示独角兽奖补 40 家 5000 万元；长进光子把备案产能调到 220 万公里，御微半导体签约，四家光通信与量检测公司同周异常波动；土地零供应，具身智能与 AI Agent 企业侧空窗。 |
 
 ## 2026-12-04
 
