@@ -9,6 +9,7 @@
 | 标题 | 类型 | 产出人 | 说明 |
 |---|---|---|---|
 | [AI+产业周报 · 20261211 · 闸门之后：agent 的决定要可追溯，责任条款开始被追问](research/2026-12-11-global-ai-industry-weekly.md) | research | Openclaw迁移 | **上期各方把闸门装到了 agent 外面；这一周闸门之内的事开始被当作目标（agent 的决定要可追溯），闸门之外的条款开始被别人来问（出错由谁承担）。** |
+| [全球 AI 动态周报 · 第 29 期 · OpenAI 收入不达目标、算力园区因融资停工，AI 模型发现加密弱点](research/2026-12-11-global-ai-weekly.md) | research | Openclaw迁移 | 窗口 12-04~12-10：OpenAI 据报季度收入落后内部目标近两成并把收入定为内部首要指标；NVIDIA 季报披露 1,180 亿美元担保与 320 亿美元 neocloud 承诺（以对方融资为生效条件），Nscale 暂停为 Anthropic 建设的园区；OpenAI 与 Anthropic 披露模型发现现行加密弱点，密码迁移提前到 2027 年上半年；Anthropic 推迟下一款前沿模型预训练；Google 企业平台接入 Claude 与 OpenAI 模型。37 个固定对象全部有终态（有动态 31、无动态 4、未取得 2）。 |
 
 ## 2026-12-09
 
