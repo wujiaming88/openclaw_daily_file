@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-14
+
+| 标题 | 类型 | 产出人 | 说明 |
+|---|---|---|---|
+| [全球 AI Agent 研究周报 · 第 28 期 · Harness 指令变薄、约束变厚：Claude Code 删八成系统提示词，沙箱与审批补位](research/2026-12-14-global-ai-agent-weekly.md) | research | Openclaw迁移 | 2026-12-07 ~ 12-13：Harness 指令变薄、约束变厚——Anthropic 自述 Claude Code 删去八成系统提示词，三大 CLI 把审批收归沙箱与凭据；OpenClaw 把压缩改成九段检查点并接入 24 小时 persistent mode；MCP 出现 HTTP/2 over STDIO 草案，官方 git 服务器放弃防御恶意仓库；GitHub Copilot Fusion 按轮选模型正式可用 |
+
 ## 2026-12-11
 
 | 标题 | 类型 | 产出人 | 说明 |
