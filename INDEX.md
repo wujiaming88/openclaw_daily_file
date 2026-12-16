@@ -15,6 +15,7 @@
 | 标题 | 类型 | 产出人 | 说明 |
 |---|---|---|---|
 | [全球 AI Agent 研究周报 · 第 28 期 · Harness 指令变薄、约束变厚：Claude Code 删八成系统提示词，沙箱与审批补位](research/2026-12-14-global-ai-agent-weekly.md) | research | Openclaw迁移 | 2026-12-07 ~ 12-13：Harness 指令变薄、约束变厚——Anthropic 自述 Claude Code 删去八成系统提示词，三大 CLI 把审批收归沙箱与凭据；OpenClaw 把压缩改成九段检查点并接入 24 小时 persistent mode；MCP 出现 HTTP/2 over STDIO 草案，官方 git 服务器放弃防御恶意仓库；GitHub Copilot Fusion 按轮选模型正式可用 |
+| [中国武汉光谷资讯周报 · 第 28 期 · 算力改按词元零售：Token 工厂日均超百亿词元、6G 揭榜任务书、两家半导体设备商意向落户](news/2026-12-14-wuhan-guanggu-weekly.md) | news | Openclaw迁移 | 上周讲补贴补多少，这周讲按什么单位结算、由谁接单：算力改按词元零售并公开价格，区里的钱改用任务书发放，半导体设备招商又补上薄膜沉积与测试两个环节；AI Agent 与具身智能企业侧仍空窗。 |
 
 ## 2026-12-11
 
