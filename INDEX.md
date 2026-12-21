@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-21
+
+| 标题 | 类型 | 产出人 | 说明 |
+|---|---|---|---|
+| [全球 AI Agent 研究周报 · 第 29 期 · 最佳实践从提示词搬进配置：Claude Code 改写用法，审批绑定到每次调用](research/2026-12-21-global-ai-agent-weekly.md) | research | Openclaw迁移 | 2026-12-14 ~ 12-20：最佳实践从提示词搬进配置——Claude Code 官方把用法改写为配置清单，同周七个版本把规则下探到 MCP 工具的单个参数，Codex、OpenAI Agents SDK、Google ADK 把审批绑定到具体调用；OpenClaw 把空闲压缩设为默认并可对运行中的编码 agent 改向；OpenAI Skydive 用桌面视频流取代截图循环，Google 免费开放新的 Gemini agent；MCP 两套官方 SDK 公开扩展点并修复三条安全公告，Gemini CLI 仓库的 API key 经 fork PR 外泄；Google 开源 SpannerCG 代码图谱以降低编码 agent 的 token 用量 |
+
 ## 2026-12-18
 
 | 标题 | 类型 | 产出人 | 说明 |
