@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-17
+
+| 标题 | 类型 | 产出人 | 说明 |
+|---|---|---|---|
+| [全球 AI Agent 基础设施研究周报 · 第 26 期 · 裁决落到每次动作，拿不准就拒绝](research/2026-12-17-global-ai-agent-infra-weekly.md) | research | Openclaw迁移 | 2026-12-10 ~ 12-16：OpenAI Agents SDK 预发布版把命令审批改成按次，OpenClaw 让 cron 每次运行前重检权限并拒绝无法完整解析的命令，一周 8 个正式版且 LTS 基线换到 11 月；Google 语义治理策略转正式可用，在 agent 之外逐个裁决工具调用；Claude API 开始拒绝限定网络云沙箱里的部分调用；计算机使用的执行面向用户桌面（OpenAI Skydive）与托管沙箱（Perplexity、Modal）两端拉开。第 25 期未刊。 |
+
 ## 2026-12-16
 
 | 标题 | 类型 | 产出人 | 说明 |
