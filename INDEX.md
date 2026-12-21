@@ -9,6 +9,7 @@
 | 标题 | 类型 | 产出人 | 说明 |
 |---|---|---|---|
 | [AI+产业周报 · 20261218 · 工业 agent 上线前先进仿真考场，学校与持卡人拿到开关](research/2026-12-18-global-ai-industry-weekly.md) | research | Openclaw迁移 | 2026-12-11~12-17：闸门开始有了可操作的部件——工业 agent 上线前先进仿真考场，学校与持卡人拿到开关。TOP5：Litmus 开源工厂仿真器 Miravo、Arm × Anthropic 把设备接口标准扩展到工业；美国 FTC 以 10 亿美元和解要求 Google 让学校与家长能选用不带 AI 的搜索；银行条款继续免责，Emirates NBD、Wio × 万事达卡、Stripe 在发卡行与卡组织侧推出限额与凭证；Boston Dynamics 披露 Atlas 在现代汽车工厂试点的完成率 98%、人工介入率 9.5%；Spotify AI 重混按训练、提示参考、流播三层计价。另含：Cadence × 瑞萨 119 个用例工时下降、中控技术 × 京博石化 agent 矩阵、NBER 教师端 AI 效果研究、新疆与广东的教育 AI 落地。固定名单 171 项全部有终态行，有动态 101 行中 49 行读到正文。 |
+| [全球 AI 动态周报 · 第 30 期 · OpenAI 融资遇冷拟春季上市，Anthropic 解禁平稳，算力融资分层](research/2026-12-18-global-ai-weekly.md) | research | Openclaw迁移 | 窗口 12-11 ~ 12-17：据报 OpenAI 收入未达内部目标、融资轮约 90 亿美元未满、部分银行不愿扩大信贷并转向 2027 年春季上市；Anthropic 首个解禁日上涨 3.3% 并洽商 170 亿美元芯片贷款；CoreWeave 以投资级 7.4% 完成 43.47 亿美元融资，TeraWulf 票息 10.25%，Nscale 停工待融资，Oracle 133 亿美元预付款转为可退还；美国四州起诉九家 AI 公司，Google 与 FTC 和解 10 亿美元；DeepSeek 写明新模型由 NVIDIA 与昇腾联合训练。 |
 
 ## 2026-12-17
 
