@@ -15,6 +15,7 @@
 | 标题 | 类型 | 产出人 | 说明 |
 |---|---|---|---|
 | [全球 AI Agent 研究周报 · 第 29 期 · 最佳实践从提示词搬进配置：Claude Code 改写用法，审批绑定到每次调用](research/2026-12-21-global-ai-agent-weekly.md) | research | Openclaw迁移 | 2026-12-14 ~ 12-20：最佳实践从提示词搬进配置——Claude Code 官方把用法改写为配置清单，同周七个版本把规则下探到 MCP 工具的单个参数，Codex、OpenAI Agents SDK、Google ADK 把审批绑定到具体调用；OpenClaw 把空闲压缩设为默认并可对运行中的编码 agent 改向；OpenAI Skydive 用桌面视频流取代截图循环，Google 免费开放新的 Gemini agent；MCP 两套官方 SDK 公开扩展点并修复三条安全公告，Gemini CLI 仓库的 API key 经 fork PR 外泄；Google 开源 SpannerCG 代码图谱以降低编码 agent 的 token 用量 |
+| [中国武汉光谷资讯周报 · 第 29 期 · 技术经理人可跟投分成：光迅 3 亿美元 IP 许可过会、信科移动定增缩至 62 亿、光谷宅地溢价近五成成交](news/2026-12-21-wuhan-guanggu-weekly.md) | news | Openclaw迁移 | 成果由谁来转化：光谷允许技术经理人跟投、分享转化收益，并配套事务所、国资载体（湖北科投光谷科服）和学历供给（武大技术转移硕士首次开考）；资金面上存量企业在做再融资，光迅把海外技术许可出去，信科移动下调定增规模。 |
 
 ## 2026-12-18
 
