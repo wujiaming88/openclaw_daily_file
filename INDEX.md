@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-24
+
+| 标题 | 类型 | 产出人 | 说明 |
+|---|---|---|---|
+| [全球 AI Agent 基础设施研究周报 · 第 27 期 · 硬规则不问模型，裁决落到参数、历史与签发者](research/2026-12-24-global-ai-agent-infra-weekly.md) | research | Openclaw迁移 | 窗口 12-17 ~ 12-23：Google 语义治理新增只判参数、不调用模型的 CEL 策略，AWS 写清策略语言「禁止优先、按会话历史计数」的机制；OpenAI Agents SDK 把按次审批带进稳定线，OpenClaw 可关闭新的永久命令批准；AWS 把跨组织委托做成托管流程，MCP SDK 把令牌绑定签发者；LangSmith 自托管给出 ClickHouse 下线流程，Graphiti 进入 1.0。 |
+
 ## 2026-12-23
 
 | 标题 | 类型 | 产出人 | 说明 |
