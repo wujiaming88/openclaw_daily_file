@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-28
+
+| 标题 | 类型 | 产出人 | 说明 |
+|---|---|---|---|
+| [全球 AI Agent 研究周报 · 第 30 期 · Opus 5.6 带着分类器进默认配置：拒绝可回退，恶意技能霸占 skills.sh 榜单](research/2026-12-28-global-ai-agent-weekly.md) | research | Openclaw迁移 | 2026-12-21 ~ 12-27：Claude Opus 5.6 / Sonnet 5.6 进入 Claude Code 默认配置，分类器把部分请求改送旧模型或返回拒绝，自助平台默认留存 30 天；约一万个恶意技能占据 skills.sh 榜单，Vercel 下架来源；MCP servers v2.10.0 与 Inspector 2.21.0 修复四个安全公告；OpenClaw stable 连发六版补上重启后的恢复，Hermes Agent v1.1.0 提前生成压缩摘要；Codex 默认自动审批审查而 Kiro Crew 关闭内置拒绝规则。 |
+
 ## 2026-12-24
 
 | 标题 | 类型 | 产出人 | 说明 |
